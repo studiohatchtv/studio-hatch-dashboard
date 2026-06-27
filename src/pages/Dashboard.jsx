@@ -5,6 +5,7 @@ import Overview from "./Overview.jsx";
 import Activity from "./Activity.jsx";
 import Subscribers from "./Subscribers.jsx";
 import Members from "./Members.jsx";
+import Campaigns from "./Campaigns.jsx";
 
 const NAV = [
   { id: "overview", label: "Genel Bakış" },
@@ -57,7 +58,7 @@ export default function Dashboard({ session, profile }) {
         {tab === "activity" && <Activity />}
         {tab === "subscribers" && <Subscribers />}
         {tab === "members" && <Members />}
-        {tab === "campaigns" && <Placeholder title="Kampanyalar" />}
+        {tab === "campaigns" && <Campaigns />}
       </main>
     </div>
   );
