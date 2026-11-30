@@ -6,10 +6,12 @@ import Activity from "./Activity.jsx";
 import Subscribers from "./Subscribers.jsx";
 import Members from "./Members.jsx";
 import Campaigns from "./Campaigns.jsx";
+import Contacts from "./Contacts.jsx";
 
 const NAV = [
   { id: "overview", label: "Genel Bakış" },
   { id: "activity", label: "Aktivite" },
+  { id: "contacts", label: "Pazarlama Listesi" },
   { id: "subscribers", label: "Aboneler" },
   { id: "members", label: "Üyeler" },
   { id: "campaigns", label: "Kampanyalar" },
@@ -56,6 +58,7 @@ export default function Dashboard({ session, profile }) {
       <main className="content">
         {tab === "overview" && <Overview />}
         {tab === "activity" && <Activity />}
+        {tab === "contacts" && <Contacts />}
         {tab === "subscribers" && <Subscribers />}
         {tab === "members" && <Members />}
         {tab === "campaigns" && <Campaigns />}

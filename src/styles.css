@@ -288,3 +288,23 @@ body {
   .side-nav { flex-direction: row; flex-wrap: wrap; }
   .side-foot { border-top: none; padding-top: 0; }
 }
+
+/* ---------- Pazarlama Listesi (Contacts) ---------- */
+.ct-toolbar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+.ct-input {
+  padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line);
+  background: var(--surface-2); color: var(--text); font-family: var(--font-body); font-size: 0.9rem;
+}
+.ct-toolbar input.ct-input { flex: 1; min-width: 220px; }
+.ct-input:focus { outline: none; border-color: var(--cyan); }
+.ct-toolbar .btn { padding: 10px 16px; }
+.ct-scroll { overflow-x: auto; }
+.ct-row { cursor: pointer; }
+.ct-sub { font-size: 0.8rem; margin-top: 3px; }
+.ct-flag { color: #e7c97a; font-size: 0.7rem; }
+.ct-yes { color: var(--cyan-light); font-weight: 600; }
+.ct-no { color: var(--gray); text-decoration: line-through; opacity: 0.6; }
+.ct-detail td { background: rgba(255, 255, 255, 0.02); }
+.ct-detail dl { display: grid; grid-template-columns: 140px 1fr; gap: 6px 16px; font-size: 0.85rem; }
+.ct-detail dt { color: var(--gray); font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; padding-top: 2px; }
+.ct-note { color: #e7c97a; }
