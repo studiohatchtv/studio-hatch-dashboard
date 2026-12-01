@@ -235,6 +235,7 @@ body {
 .pill-cyan { color: var(--cyan-light); background: rgba(6, 182, 212, 0.12); border-color: rgba(6, 182, 212, 0.3); }
 .pill-muted { color: var(--gray); background: rgba(255, 255, 255, 0.04); border-color: var(--line); }
 .pill-gold { color: #e7c97a; background: rgba(231, 201, 122, 0.12); border-color: rgba(231, 201, 122, 0.3); }
+.pill-green { color: #6ee7a8; background: rgba(34, 197, 94, 0.12); border-color: rgba(34, 197, 94, 0.3); }
 .points { font-family: var(--font-display); font-weight: 600; color: var(--cyan-light); }
 
 /* ---------- Brevo control center (Campaigns) ---------- */

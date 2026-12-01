@@ -1,8 +1,9 @@
 import { Fragment, useEffect, useMemo, useState } from "react";
 import { supabase } from "../lib/supabase.js";
 
-// Pazarlama Listesi: Passo + Flow kiosk + HATCH'e Katıl birleşik kişi listesi (tablo: pazarlama_kisileri)
-const SOURCES = ["Passo", "Flow kiosk", "HATCH'e Katıl"];
+// Pazarlama Listesi: Passo + Flow kiosk + Web bülteni + HATCH'e Katıl birleşik kişi listesi (tablo: pazarlama_kisileri)
+// Flow'daki yeni kiosk/web/başvuru kayıtları otomatik düşer (studio-hatch-web/supabase/pazarlama-senkron.sql)
+const SOURCES = ["Passo", "Flow kiosk", "Web bülteni", "HATCH'e Katıl"];
 const fmtDate = (d) => (d ? new Date(d).toLocaleDateString("tr-TR") : "");
 const fmtTL = (n) => (Number(n) ? Number(n).toLocaleString("tr-TR", { maximumFractionDigits: 0 }) + " ₺" : "–");
 const norm = (s) => (s || "").toLocaleLowerCase("tr-TR");
@@ -75,7 +76,7 @@ export default function Contacts() {
   return (
     <div className="page">
       <h1>Pazarlama Listesi</h1>
-      <p className="muted page-sub">Passo, Flow kiosk ve HATCH'e Katıl kayıtları · mükerrerler birleştirilmiş</p>
+      <p className="muted page-sub">Passo, Flow kiosk, web bülteni ve HATCH'e Katıl kayıtları · yeni kayıtlar otomatik düşer · mükerrerler birleştirilmiş</p>
 
       {err && <p className="form-err">{err}</p>}
 
@@ -136,7 +137,7 @@ export default function Contacts() {
                       </td>
                       <td>
                         {(r.kaynak || "").split(" + ").map((s) => (
-                          <span key={s} className={`pill ${s === "Passo" ? "pill-cyan" : s === "Flow kiosk" ? "pill-gold" : "pill-muted"}`} style={{ marginRight: 4 }}>{s}</span>
+                          <span key={s} className={`pill ${s === "Passo" ? "pill-cyan" : s === "Flow kiosk" ? "pill-gold" : s === "Web bülteni" ? "pill-green" : "pill-muted"}`} style={{ marginRight: 4 }}>{s}</span>
                         ))}
                       </td>
                       <td className="ct-sub">
